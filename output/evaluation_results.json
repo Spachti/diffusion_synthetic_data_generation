@@ -1,0 +1,30 @@
+{
+    "object": [
+        {
+            "augmented_image": "augmented_bus_with_object_cat.png",
+            "detection_confidence": 0.91
+        },
+        {
+            "augmented_image": "augmented_boats_with_object_airplane.png",
+            "detection_confidence": 0.88
+        },
+        {
+            "augmented_image": "augmented_room_with_object_clock.png",
+            "detection_confidence": 0.91
+        }
+    ],
+    "text": [
+        {
+            "augmented_image": "augmented_bus_with_text_BUS.png",
+            "extracted_text": "R"
+        },
+        {
+            "augmented_image": "augmented_person_with_text_Brick!.png",
+            "extracted_text": "TOTAL"
+        },
+        {
+            "augmented_image": "augmented_room_with_text_Sweet Dreams Hotel.png",
+            "extracted_text": "L"
+        }
+    ]
+}

@@ -1,0 +1,39 @@
+{
+    "object": [
+      {
+        "base_image": "base_images/bus.jpg",
+        "mask_image": "mask_images/mask_bus_object.png",
+        "object_image": "object_images/cat.jpg",
+        "object_class": "cat"
+      },
+      {
+        "base_image": "base_images/boats.jpg",
+        "mask_image": "mask_images/mask_boats_object.png",
+        "object_image": "object_images/airplane.jpg",
+        "object_class": "airplane"
+      },
+      {
+        "base_image": "base_images/room.jpg",
+        "mask_image": "mask_images/mask_room_object.png",
+        "object_image": "object_images/clock.jpg",
+        "object_class": "clock"
+      }
+    ],
+    "text": [
+      {
+        "base_image": "base_images/bus.jpg",
+        "mask_image": "mask_images/mask_bus_text.png",
+        "text": "BUS"
+      },
+      {
+        "base_image": "base_images/person.jpg",
+        "mask_image": "mask_images/mask_person_text.png",
+        "text": "Brick!"
+      },
+      {
+        "base_image": "base_images/room.jpg",
+        "mask_image": "mask_images/mask_room_text.png",
+        "text": "Sweet Dreams Hotel"
+      }
+    ]
+  }
