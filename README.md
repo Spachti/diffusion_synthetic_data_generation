@@ -1,4 +1,4 @@
-# AI-Powered Synthetic Image Augmentation
+# Diffusion-Powered Synthetic Image Augmentation
 
 This project provides a containerized script for augmenting images by inserting objects or text using diffusion models. The script is packaged in a Docker container designed to run on an NVIDIA GPU.
 
